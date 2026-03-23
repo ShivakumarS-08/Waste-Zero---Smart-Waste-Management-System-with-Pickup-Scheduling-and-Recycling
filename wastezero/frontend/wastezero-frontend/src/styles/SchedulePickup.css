@@ -1,0 +1,423 @@
+.sp-page {
+  width: 100%;
+  max-width: 1040px;
+}
+
+.sp-header {
+  margin-bottom: 12px;
+}
+
+.sp-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.sp-header p {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.sp-tabs {
+  display: flex;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.sp-tab {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.sp-tab.active,
+.sp-tab:hover {
+  background: #ffffff;
+  color: #1f2937;
+}
+
+.sp-tabs .sp-tab.active {
+  box-shadow: inset 0 -2px 0 #1f7a6b;
+}
+
+.sp-columns {
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+}
+
+.sp-col {
+  flex: 1;
+  min-width: 0;
+}
+
+.sp-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 18px 18px 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+
+.sp-card-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 6px;
+}
+
+.sp-card-sub {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.sp-form-body {
+  padding-top: 2px;
+}
+
+.sp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.sp-field label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #374151;
+}
+
+.sp-help {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: -2px;
+}
+
+.sp-footnote {
+  font-size: 11px;
+  color: #9ca3af;
+  margin-top: 8px;
+}
+
+.sp-field input,
+.sp-field select,
+.sp-field textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #e5e7eb;
+  font-size: 13px;
+  outline: none;
+  background: #fff;
+  color: #111827;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.sp-field textarea {
+  min-height: 120px;
+  resize: none;
+  line-height: 1.6;
+}
+
+.sp-field input:focus,
+.sp-field select:focus,
+.sp-field textarea:focus {
+  border-color: #1f7a6b;
+  box-shadow: 0 0 0 3px rgba(31, 122, 107, 0.12);
+}
+
+.sp-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.sp-radio-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 18px;
+  padding-top: 6px;
+}
+
+.sp-radio {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #eef2f7;
+  cursor: pointer;
+  user-select: none;
+}
+
+.sp-radio input {
+  width: 16px;
+  height: 16px;
+  accent-color: #1f7a6b;
+}
+
+.sp-radio span {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.sp-actions-right {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 6px;
+}
+
+.sp-actions-between {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+.sp-primary-btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  background: #1f7a6b;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.sp-primary-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px rgba(31, 122, 107, 0.18);
+}
+
+.sp-primary-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.sp-secondary-btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  color: #4b5563;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.sp-secondary-btn:hover {
+  background: #f9fafb;
+  border-color: #d1d5db;
+}
+
+.sp-error {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 4px 0 8px;
+}
+
+.sp-history-sub {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 14px;
+}
+
+.sp-history-empty {
+  text-align: center;
+  padding: 30px 12px;
+}
+
+.sp-history-empty-text {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-bottom: 16px;
+}
+
+.sp-history-empty-btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  color: #1f2937;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.sp-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sp-history-item {
+  border: 1px solid #f3f4f6;
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sp-history-date {
+  font-size: 12px;
+  font-weight: 700;
+  color: #374151;
+  margin-bottom: 4px;
+}
+
+.sp-history-meta {
+  font-size: 11px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.sp-history-address {
+  font-size: 12px;
+  color: #4b5563;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 520px;
+}
+
+.sp-history-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  height: fit-content;
+  text-transform: capitalize;
+}
+
+.status-pending { background: #fef3c7; color: #92400e; }
+.status-accepted { background: #dbeafe; color: #1e40af; }
+.status-in-transit { background: #fff7ed; color: #9a3412; }
+.status-completed { background: #ecfdf5; color: #065f46; }
+
+.sp-history-more {
+  text-align: center;
+  font-size: 11px;
+  color: #9ca3af;
+  padding-top: 6px;
+}
+
+.sp-schedule-container {
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+}
+
+.sp-calendar-section { flex: 2; min-width: 0; }
+.sp-reminders-section { flex: 1; min-width: 280px; }
+
+.sp-calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sp-calendar-header h3 { font-size: 18px; color: #111827; }
+
+.sp-calendar-nav { display: flex; gap: 8px; }
+.sp-calendar-nav button {
+  padding: 4px 10px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.sp-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1px;
+  background: #e5e7eb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.sp-day-label {
+  background: #f9fafb;
+  padding: 10px;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: #6b7280;
+}
+
+.sp-day {
+  background: white;
+  min-height: 80px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sp-day.empty { background: #fcfcfc; }
+.sp-day .day-number { font-size: 12px; font-weight: 600; color: #374151; }
+
+.day-events { display: flex; flex-wrap: wrap; gap: 4px; }
+.pickup-marker {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.pickup-marker.pending { background: #f59e0b; }
+.pickup-marker.accepted { background: #3b82f6; }
+.pickup-marker.completed { background: #10b981; }
+
+.sp-reminder-list { display: flex; flex-direction: column; gap: 12px; padding-top: 12px; }
+
+.sp-reminder-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 10px;
+  border-left: 4px solid #11635c;
+}
+
+.status-indicator { width: 4px; border-radius: 2px; }
+.status-indicator.pending { background: #f59e0b; }
+.status-indicator.accepted { background: #3b82f6; }
+
+.reminder-content strong { display: block; font-size: 13px; color: #111827; }
+.reminder-content p { font-size: 11px; color: #4b5563; margin: 2px 0; }
+.reminder-content small { font-size: 10px; color: #9ca3af; }
+
+@media (max-width: 900px) {
+  .sp-schedule-container { flex-direction: column; }
+  .sp-reminders-section { width: 100%; }
+}
+
